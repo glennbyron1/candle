@@ -1,0 +1,7 @@
+# Candle targets — copy to candle-targets.txt and edit.
+# pem:<path>        a certificate file on disk
+# tls:<host>:<port> a live TLS endpoint
+pem:test/expiring-soon.pem
+pem:test/healthy.pem
+# tls:gitlab.lab.internal:443
+# tls:10.10.20.25:443
